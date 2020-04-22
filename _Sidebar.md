@@ -1,4 +1,4 @@
-[[https://github.com/ICoR-code/SRTI/blob/master/SRTI_GUI/source/extraResources/docs/html/images/srti_logo_header_64.png]]
+[[https://github.com/ICoR-code/SRTI/blob/master/SRTI_GUI/source/extraResources/docs/html/images/srti_logo_v10000_header_64.png]]
 <ol>
 <li>Home</li>
 <ol>
