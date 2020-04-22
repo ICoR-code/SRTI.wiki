@@ -125,7 +125,7 @@
 		<a href="https://github.com/ICoR-code/SRTI/blob/master/SRTI_Compiled/SRTI_v2_00_00/build/Java-Server/settings.txt" 
 		target="_blank">https://github.com/ICoR-code/SRTI/blob/master/SRTI_Compiled/SRTI_v2_00_00/build/Java-Server/settings.txt</a>.
 		That example can be seen below:</p>
-<code style="display: block; white-space: pre-wrap;">
+<pre>
 {
     "portNumber": 42012,
     "guiOn": true,
@@ -140,8 +140,8 @@
     "concurrentProcessing": true,
     "oldMessageGUILimit": 10
 }	
+</pre>
 <br>
-</code>
 		<p>The properties include:</p>
 		<ul>
 			<li><b>"portNumber"</b>: [<i>integer</i>], a preferred port number to open the RTI Server on.</li>
