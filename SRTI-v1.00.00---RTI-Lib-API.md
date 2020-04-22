@@ -1,4 +1,4 @@
-<h2>SRTI v2.00.00 - RTI Lib API:</h2>
+<h2>SRTI v1.00.00 - RTI Lib API:</h2>
 		<p>This section provides extra details on the functionality of the RTI Lib API.</p>
 		
 <br>
