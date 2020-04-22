@@ -8,9 +8,6 @@ Welcome to the SRTI wiki!
 		More information about the ICoR project, its initiatives and team members can be found at 
 		<b><a href="https://icor.engin.umich.edu/" target="_blank">https://icor.engin.umich.edu/</a></b></p>
 		<p><i>(If not already doing so, please open weblinks in a web-browser, and not within the v2 GUI browser.)</i></p>
-		<p><i>(This HTML documentaton is stored locally on your machine alongside the downloaded SRTI v2 GUI. 
-		If accessed through the unpackaged version of the v2 GUI executable, you can find the HTML documentation 
-		under ".\resources\extraResources\docs\html\" on your computer's file system, from the root location of 
-		the v2 GUI executable. Each HTML file can be opened in a standard web browser for your convenience.)</i></p>
-		<p>Documentation was originally written on March 31, 2020.</p>
+		<p><i>(Part of this documentation can be found in HTML format with the SRTI v2 GUI tool, and can be accessed in .pdf format at the following url: <a href="https://github.com/ICoR-code/SRTI/tree/master/SRTI_Documentation">https://github.com/ICoR-code/SRTI/tree/master/SRTI_Documentation</a>)</i></p>
+		<p>Wiki Documentation was originally written on March 31, 2020.</p>
 		<p>Documentation was last updated on April 22, 2020.</p>
