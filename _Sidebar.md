@@ -19,16 +19,16 @@
 <li>SRTI v2 GUI</li>
 <ol>
                         <li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2.00.00:-How-To-Install,-Download" target="doccontent">How To Install / Download</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_introduction.html" target="doccontent">SRTI v2 GUI - Introduction</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_layout.html" target="doccontent">SRTI v2 GUI - Layout</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_addingsimulator.html" target="doccontent">SRTI v2 GUI - Adding Simulator</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_addingmessage.html" target="doccontent">SRTI v2 GUI - Adding Message</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_addingpublishsubscribe.html" target="doccontent">SRTI v2 GUI - Adding Publish / Subscribe</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_deletingobjects.html" target="doccontent">SRTI v2 GUI - Deleting Objects</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_differentstages.html" target="doccontent">SRTI v2 GUI - Different Stages</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_additionalsimulatorproperties.html" target="doccontent">SRTI v2 GUI - Additional Simulator and Message Properties</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_rtiserverproperties.html" target="doccontent">SRTI v2 GUI - RTI Server Properties</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_savingproject.html" target="doccontent">SRTI v2 GUI - Saving Project</a></li>
-			<li><a href="srtiv2gui_doc_v2gui_executionwithgui.html" target="doccontent">SRTI v2 GUI - Execution (with GUI)</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Introduction" target="doccontent">SRTI v2 GUI - Introduction</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Layout" target="doccontent">SRTI v2 GUI - Layout</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Adding-Simulator" target="doccontent">SRTI v2 GUI - Adding Simulator</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Adding-Message" target="doccontent">SRTI v2 GUI - Adding Message</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Adding-Publish,-Subscribe" target="doccontent">SRTI v2 GUI - Adding Publish / Subscribe</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Deleting-Objects" target="doccontent">SRTI v2 GUI - Deleting Objects</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Different-Stages" target="doccontent">SRTI v2 GUI - Different Stages</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Additional-Simulator-and-Message-Properties" target="doccontent">SRTI v2 GUI - Additional Simulator and Message Properties</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-RTI-Server-Properties" target="doccontent">SRTI v2 GUI - RTI Server Properties</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Saving-Project" target="doccontent">SRTI v2 GUI - Saving Project</a></li>
+			<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v2-GUI:-Execution-(with-GUI)" target="doccontent">SRTI v2 GUI - Execution (with GUI)</a></li>
 </ol>
 </ol>
