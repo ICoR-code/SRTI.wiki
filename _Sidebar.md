@@ -9,7 +9,7 @@
 <ol>
 <li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v1.00.00:-How-To-Install,-Download">How To Install / Download</a></li>
 <li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v1.00.00:-Introduction">Introduction</a></li>
-<li>RTI Server</li>
+<li><a href="https://github.com/ICoR-code/SRTI/wiki/SRTI-v1.00.00---RTI-Server">RTI Server</a></li>
 <li>RTI Lib API</li>
 <li>User Simulations</li>
 <li>Execution</li>
