@@ -401,15 +401,15 @@ class Groceries_A:
 	wantApples = 0;
 
 	def Initialize(self):
-		totalApples = 4;
-		wantApples = 0;
+		self.totalApples = 4;
+		self.wantApples = 0;
 	
 	def UpdateNextStep(self):
-		if (totalApples <= 1):
-			wantApples = 5;
+		if (self.totalApples <= 1):
+			self.wantApples = 5;
 		else:
-			wantApples = 0;
-		totalApples = totalApples - 1;	
+			self.wantApples = 0;
+		self.totalApples = self.totalApples - 1;	
 </pre>
 <pre>
 {
